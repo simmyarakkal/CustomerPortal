@@ -162,11 +162,11 @@ cmpaddress:e.target.value})} variant="standard" />
   }
   return (
 
-    <div>
+    <div className='w-75 p-3 gap-2' >
 
 
 
-      <Box sx={{ marginLeft: "200px",marginRight: "200px" ,marginTop: "10px"  }}>
+      <Box sx={{ marginTop: "10px"  }}>
         <Stepper activeStep={activeStep}>
           {steps.map((label, index) => {
             const stepProps = {};
