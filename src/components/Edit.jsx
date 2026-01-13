@@ -136,26 +136,26 @@ setEditData(result.data)
       <div> 
             <h1>Personal Details</h1>
             <div className='d-flex row p-3 gap-2' >
-      <TextField id="standard-basic" label="Full Name" value={editData?.name}  onChange={(e)=>setEditData({...editData, name:e.target.value})} variant="standard" />
-      <TextField id="standard-address" label="Address"  multiline rows={5} value={editData?.address} onChange={(e)=>setEditData({...editData,
+      Full Name<TextField id="standard-basic" label="" value={editData?.name}  onChange={(e)=>setEditData({...editData, name:e.target.value})} variant="standard" />
+      Address<TextField id="standard-address" label=""  multiline rows={5} value={editData?.address} onChange={(e)=>setEditData({...editData,
       address:e.target.value})} variant="standard" />
-      <TextField id="standard-email" label="email"  value={editData?.email} onChange={(e)=>setEditData({...editData,
+     email <TextField id="standard-email" label=""  value={editData?.email} onChange={(e)=>setEditData({...editData,
       email:e.target.value})} variant="standard" />
-      <TextField id="standard-phone" label="phone"  value={editData?.phone} onChange={(e)=>setEditData({...editData,
+     phone <TextField id="standard-phone" label=""  value={editData?.phone} onChange={(e)=>setEditData({...editData,
       phone:e.target.value})} variant="standard" />
             </div>
              
                   <h1>Professional Details</h1> 
                   <div className='d-flex row p-3 gap-2' >
-            <TextField id="standard-job" label="Job" value={editData?.job} onChange={(e)=>setEditData({...editData,
+           Job <TextField id="standard-job" label="" value={editData?.job} onChange={(e)=>setEditData({...editData,
             job:e.target.value})} variant="standard" />
-            <TextField id="standard-designation" label="Designation" rows={5} value={editData?.designation} onChange={(e)=>setEditData({...editData,
+           Designation <TextField id="standard-designation" label="" rows={5} value={editData?.designation} onChange={(e)=>setEditData({...editData,
             designation:e.target.value})} variant="standard" />
-            <TextField id="standard-company" label="Company"  value={editData?.company} onChange={(e)=>setEditData({...editData,
+            Company<TextField id="standard-company" label=""  value={editData?.company} onChange={(e)=>setEditData({...editData,
             company:e.target.value})} variant="standard" />
-            <TextField id="standard-income" label="Income"  value={editData?.income} onChange={(e)=>setEditData({...editData,
+           Income <TextField id="standard-income" label=""  value={editData?.income} onChange={(e)=>setEditData({...editData,
             income:e.target.value})} variant="standard" />
-            <TextField id="standard-cmpaddress" multiline label="Company Address" rows={5} value={editData?.cmpaddress} onChange={(e)=>setEditData({...editData,
+            Company Address<TextField id="standard-cmpaddress" multiline label="" rows={5} value={editData?.cmpaddress} onChange={(e)=>setEditData({...editData,
             cmpaddress:e.target.value})} variant="standard" />
                   </div>
                 </div>
